@@ -8,7 +8,7 @@
 **The information in this site is "AS IS" with no warranties, and confers no rights.** Anyway, enjoy this page! :thumbsup: 
 
 ## About This Page
-This page describes how to create a **Exchange Server 2013 cluster with EXPRESSCLUSTER X**.
+This page describes how to create a **Exchange Server 2010 cluster with EXPRESSCLUSTER X**.
 
 ## Evaluation Environment
 I have created a 2 nodes act-act cluster as below.
@@ -18,18 +18,22 @@ _FIXME: Cluster Diagram_
 I hope you can create a 3 or more nodes cluster with following steps. If you can create that kind of cluster, please let me know.
 
 ### Active Directory
-* Windows Server 2012 R2 Datacenter
+* Windows Server 2008 R2 Enterprise SP1
 
 ### Cluster Nodes
-* Windows Server 2012 R2 Datacenter
-* Exchange Server 2013 Enterprise CU6
+* Windows Server 2008 R2 Enterprise SP1
+* Exchange Server 2010 Enterprise SP3 RU7
 * EXPRESSCLUSTER X 3.2
 
 
-## Prerequisites for Exchange Server 2013
+## Prerequisites for Exchange Server 2010
+Please visit the FIXME.
+
+<!--
 Please visit the [TechNet](http://technet.microsoft.com/en-us/library/bb691354(v=exchg.150).aspx).
 
 Anyway, you need **a lot of memory**. In my lab, I need at least **6 GB** to run Exchange Server services smoothly. He (or She) is so greedy... :stuck_out_tongue: At last, I prepared 8 GB for him (or her).
+-->
 
 ## Prerequisites for EXPRESSCLUSTER X
 1. Partitions for data mirroring
@@ -55,7 +59,9 @@ PS > Set-ExecutionPolicy RemoteSigned
 ```
 <!-- Comment out
 ## Add Cluster Nodes to Security Groups
+<!--
 You need to add cluster nodes to **Organization Management** of Microsoft Exchange Security Group and **Schema Admin** to execute the [PowerShell scripts](https://github.com/fukunagt/Exchange-Server-2013/wiki/Clustering-with-EXPRESSCLUSTER#setup-scripts-to-control-a-mailbox-database).
+-->
 
 ### Organization Management
 1. Log on Active Directory server.
@@ -143,7 +149,7 @@ PS > Dismount-Database -Identity DB01
 1. Click **Browse** and select the mailbox database that you created.
 
 ## Setup Scripts to Control a Mailbox Database
-1. Copy following scripts from [the repository](https://github.com/fukunagt/Exchange-Server-2013/tree/master/script) to your PC.
+1. Copy following scripts from [the repository](https://github.com/fukunagt/Exchange-Server-2010/tree/master/script) to your PC.
    * CheckExchangeServices01.bat
    * CheckExchangeServices02.bat
    * CheckExchangeServices.ps1
@@ -207,11 +213,11 @@ PS > Dismount-Database -Identity DB01
 ## Mail Send/Receive Test
 Please use Outlook or OWA (Outlook Web App) for mail send/receive test. And please check you can send/receive emails after failover/failback.
 
-### Outlook 2013
+### Outlook 2010
 1. Log on your PC with administrators account.
-1. Install Outlook 2013.
+1. Install Outlook 2010.
 1. Log on your PC with some user account has a mailbox.
-1. Startup Outlook 2013 and set up an account. I recommend **Auto Account Setup**.
+1. Startup Outlook 2010 and set up an account. I recommend **Auto Account Setup**.
 
 ### OWA (Outlook Web App) 
 1. Startup a web browser.
