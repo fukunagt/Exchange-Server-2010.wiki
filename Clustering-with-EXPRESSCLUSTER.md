@@ -261,7 +261,7 @@ It is to execute CheckExchangeServices02.bat.
 It is to execute CheckExchangeServices.ps1.
 
 #### CheckExchangeServices.ps1
-It is to check if all Exchange services are running.
+It is to check if all Exchange services are running. If any services are not running, this script will start the services and wait for them to be running.
 
 #### ControlActiveDirectory01.bat
 It is to execute ControlActiveDirectory02.bat.
