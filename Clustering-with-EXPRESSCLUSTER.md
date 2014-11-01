@@ -5,7 +5,7 @@
 -->
 
 ## Disclaimer
-**The information in this site is "AS IS" with no warranties, and confers no rights.** Anyway, enjoy this page! :thumbsup: 
+**The information in this site is "AS IS" with no warranties, and confers no rights.** Anyway, enjoy this page :thumbsup: 
 
 ## About This Page
 This page describes how to create a **Exchange Server 2010 cluster with EXPRESSCLUSTER X**.
@@ -208,11 +208,13 @@ PS > Dismount-Database -Identity DB01
 Please use Outlook or OWA (Outlook Web App) for mail send/receive test. And please check you can send/receive emails after failover/failback.
 
 ### Outlook 2010
+_FIXME_
+<!--
 1. Log on your PC with administrators account.
 1. Install Outlook 2010.
 1. Log on your PC with some user account has a mailbox.
 1. Startup Outlook 2010 and set up an account. I recommend **Auto Account Setup**.
-
+-->
 ### OWA (Outlook Web App) 
 1. Startup a web browser.
 1. Access to **https://(floating IP address or virtual computer name)/owa**.
