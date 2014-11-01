@@ -65,7 +65,6 @@ For more information, please visit [NEC website](http://www.nec.com/en/global/pr
 ## Install Exchange Server
 1. Install Mailbox and Client Access Server roles on a primary cluster node.
 1. Install Mailbox and Client Access Server roles on a secondary cluster node.  
-1. Stop and disable **Microsoft Exchange Search Host Controller (HostControllerService)** on both nodes using Service Control Manager (services.msc).
 
 ## Check and Change Execution Policy for PowerShell
 1. Log on all cluster nodes.
@@ -77,32 +76,6 @@ PS > Get-ExecutionPolicy
 Unrestricted
 PS > Set-ExecutionPolicy RemoteSigned
 ```
-<!-- Comment out
-## Add Cluster Nodes to Security Groups
-<!--
-You need to add cluster nodes to **Organization Management** of Microsoft Exchange Security Group and **Schema Admin** to execute the [PowerShell scripts](https://github.com/fukunagt/Exchange-Server-2013/wiki/Clustering-with-EXPRESSCLUSTER#setup-scripts-to-control-a-mailbox-database).
--->
-
-### Organization Management
-1. Log on Active Directory server.
-1. Click **Administrative Tools** on Start screen.
-1. Click **Active Directory Users and Computers**.
-1. On left pane, click **Microsoft Exchange Security Group**.
- 1. On right pane, right click **Organization Management** and select **Properties**.
- 1. Click **Member** tab and click **Add**.
- 1. Click **Object Types** adn check **Computers**.
- 1. Enter your cluster nodes name and click **OK**.
-
-### Schema Admins
-1. Log on Active Directory server.
-1. Click **Administrative Tools** on Start screen.
-1. Click **Active Directory Users and Computers**.
-1. On left pane, click **Users**.
- 1. On right pane, right click **Schema Admin** and select **Properties**.
- 1. Click **Member** tab and click **Add**.
- 1. Click **Object Types** adn check **Computers**.
- 1. Enter your cluster nodes name and click **OK**.
--->
 
 ## Copy RemoteExchange.ps1 and Modify It
 1. Move to Exchange install folder (ex. C:\\Program Files\Microsoft\Exchange Server\V15\Bin) .
