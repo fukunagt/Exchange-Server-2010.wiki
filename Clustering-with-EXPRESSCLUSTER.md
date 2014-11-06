@@ -136,6 +136,8 @@ PS > Dismount-Database -Identity DB01
 ```
 
 ## Setup Mailbox Users
+_FIXME_
+<!--
 1. Launch any web browser and access to Exchange Control Panel (ECP, https://_primary-node-address_/ecp).
 1. Log on ECP with Administrator account.
 1. On left pane, click **recipients**.
@@ -143,6 +145,7 @@ PS > Dismount-Database -Identity DB01
 1. Click Plus icon [+] and select **User mailbox**.
 1. Fill some parameters and click **More options** in the bottom of the window.
 1. Click **Browse** and select the mailbox database that you created.
+-->
 
 ## Setup Scripts to Control a Mailbox Database
 1. Copy following scripts from [the repository](https://github.com/fukunagt/Exchange-Server-2010/tree/master/script) to your PC.
@@ -210,13 +213,11 @@ PS > Dismount-Database -Identity DB01
 Please use Outlook or OWA (Outlook Web App) for mail send/receive test. And please check you can send/receive emails after failover/failback.
 
 ### Outlook 2010
-_FIXME_
-<!--
 1. Log on your PC with administrators account.
 1. Install Outlook 2010.
 1. Log on your PC with some user account has a mailbox.
 1. Startup Outlook 2010 and set up an account. I recommend **Auto Account Setup**.
--->
+
 ### OWA (Outlook Web App) 
 1. Startup a web browser.
 1. Access to **https://(floating IP address or virtual computer name)/owa**.
