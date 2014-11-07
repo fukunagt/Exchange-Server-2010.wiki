@@ -136,16 +136,13 @@ PS > Dismount-Database -Identity DB01
 ```
 
 ## Setup Mailbox Users
-_FIXME_
-<!--
-1. Launch any web browser and access to Exchange Control Panel (ECP, https://_primary-node-address_/ecp).
-1. Log on ECP with Administrator account.
-1. On left pane, click **recipients**.
-1. On right pane, click **mailboxes**
-1. Click Plus icon [+] and select **User mailbox**.
-1. Fill some parameters and click **More options** in the bottom of the window.
-1. Click **Browse** and select the mailbox database that you created.
--->
+1. Launch **Exchange Management Console**. 
+1. Clikc **Recipient Configuration**.
+1. Right click **Mailbox** and click **New Mailbox**.
+1. Click **User Mailbox** and click **Next**.
+1. Check **New user** or **Existing users** and click **Next**.
+  *. If you check **New user**, please fill all parameters as you like and click **Next**.
+1. Check **Specify the mailbox database rather than using a database automatically selected** and click **Browse**. Select the mailbox database that you created.
 
 ## Setup Scripts to Control a Mailbox Database
 1. Copy following scripts from [the repository](https://github.com/fukunagt/Exchange-Server-2010/tree/master/script) to your PC.
