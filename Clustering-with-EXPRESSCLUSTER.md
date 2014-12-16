@@ -2,7 +2,7 @@
 * [Disclaimer](#disclaimer)
 * [About This Page](#about-this-page)
 * [Evaluation Environment](#evaluation-environment)
-* [Prerequisites for Exchange Server 2013](#prerequisites-for-exchange-server-2010)
+* [Prerequisites for Exchange Server 2010](#prerequisites-for-exchange-server-2010)
 * [Prerequisites for EXPRESSCLUSTER X](#prerequisites-for-expresscluster-x)
 * [Install Exchange Server](#install-exchange-server)
 * [Check and Change Execution Policy for PowerShell](#check-and-change-execution-policy-for-powershell)
