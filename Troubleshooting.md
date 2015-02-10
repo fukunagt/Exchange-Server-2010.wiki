@@ -1,7 +1,11 @@
 ## Index
 
 ## How to Recover Exchange Server using ADSI Configuration in Active Directory
-FIXME
+After Exchange Server crashed and you reinstall OS, you can recover Exchange Server using ADSI configuration in Active Directory. It is really nice capability!. If you type **Setup /m:RecoverServer**, Exchange roles will be installed and configuration will be recovered automatically.
+
+See also;
+
+https://technet.microsoft.com/en-us/library/ff805039(v=exchg.141).aspx
 
 ## PowerShell Errors
 ### Unable to find a default server with Active Directory Web Services running
