@@ -251,7 +251,7 @@ Please use Outlook or OWA (Outlook Web App) for mail send/receive test. And plea
 
 ## Appendix
 ### How to Create Active-Active Cluster
-If you want to create an Active-Active cluster, you need one more failover group. If you use a mirror disk resource, the resources of second failover group will be as follow.
+If you want to create an Active-Active cluster, you need one more failover group to control the other mailbox databaase. If you use a mirror disk resource, the resources of second failover group will be as follow.
 
 |Depth|Resource                      |Name                    |
 |:----|:-----------------------------|:-----------------------|
@@ -264,12 +264,12 @@ If you want to create an Active-Active cluster, you need one more failover group
 
 * appli-control-AD-DB02
  * **Start Path** should be below;
-  * Start Path: ControlActiveDirectory01.bat Your Mailbox Database ID (ex. DB02)
+   * Start Path: ControlActiveDirectory01.bat **DB02**
 
 * appli-control-DB-DB02
  * **Start Path** and **Stop Path** should be as below;
-      * Start Path: ControlMailboxDatabase01.bat **DBB02** Mount
-      * Stop Path:  ControlMailboxDatabase01.bat **DB02** Dismount
+    * Start Path: ControlMailboxDatabase01.bat **DB02** Mount
+    * Stop Path:  ControlMailboxDatabase01.bat **DB02** Dismount
 
 
 ### How to Debug the Scripts
