@@ -14,6 +14,8 @@
 * [Setup Scripts to Control a Mailbox Database](#setup-scripts-to-control-a-mailbox-database)
 * [Send and Receive Email Test](#send-and-receive-email-test)
 * [Appendix](#appendix)
+** [How to Debug the Scripts](#how-to-debug-the-scripts)
+** [The Purpose of the Scripts](#the-purpose-of-the-scripts)
 
 ## Disclaimer
 **The information in this site is "AS IS" with no warranties, and confers no rights.**
