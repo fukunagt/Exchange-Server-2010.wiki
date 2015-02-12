@@ -192,7 +192,7 @@ PS > Dismount-Database -Identity DB01
 1. Add 2nd application resource (ex. appli-control-AD-DB01).
    1. Right click a failover group and click **Add Resouce**.
    1. Select **application resource** for **Type** and set a resource name for **Name**. Then, click **Next**.
-   1. Uncheck the box of **Follow the default dependency**. Then, select the virtual computer name resource (ex. vcom) and click **Add**. After that, click **Next**.
+   1. Uncheck the box of **Follow the default dependency**. Then, select the virtual computer name resource (ex. vcom-DB01) and click **Add**. After that, click **Next**.
    1. Check **Retry Count** or **Failover Threshold** and click **Next**.
    1. Check **Non-Resident** and set following parameter for **Start Path**. Then, click **Finish**.
       * Start Path: ControlActiveDirectory01.bat **Your Mailbox Database ID (ex. DB01)**
@@ -230,8 +230,8 @@ PS > Dismount-Database -Identity DB01
 |Depth|Resource                      |Name                    |
 |:----|:-----------------------------|:-----------------------|
 |0    |1st application resource      |appli-check-service-DB01|
-|1    |Floating IP resource          |fip-DB01                |
-|2    |Virtual computer name resource|vcom-DB01               |
+|1    |Floating IP resource          |fip-DB01 (optional)     |
+|2    |Virtual computer name resource|vcom-DB01 (optional)    |
 |3    |2nd application resource      |appli-control-AD-DB01   |
 |4    |Mirror disk resource          |md-DB01                 |
 |5    |3rd application resource      |appli-control-DB-DB01   |
@@ -256,11 +256,20 @@ If you want to create an Active-Active cluster, you need one more failover group
 |Depth|Resource                      |Name                    |
 |:----|:-----------------------------|:-----------------------|
 |0    |1st application resource      |appli-check-service-DB02|
-|1    |Floating IP resource          |fip-DB02                |
-|2    |Virtual computer name resource|vcom-DB02               |
+|1    |Floating IP resource          |fip-DB02 (optional)     |
+|2    |Virtual computer name resource|vcom-DB02 (optional)    |
 |3    |2nd application resource      |appli-control-AD-DB02   |
 |4    |Mirror disk resource          |md-DB02                 |
 |5    |3rd application resource      |appli-control-DB-DB02   |
+
+* appli-control-AD-DB02
+ * **Start Path** should be below;
+  * Start Path: ControlActiveDirectory01.bat Your Mailbox Database ID (ex. DB02)
+
+* appli-control-DB-DB02
+ * **Start Path** and **Stop Path** should be as below;
+      * Start Path: ControlMailboxDatabase01.bat **DBB02** Mount
+      * Stop Path:  ControlMailboxDatabase01.bat **DB02** Dismount
 
 
 ### How to Debug the Scripts
