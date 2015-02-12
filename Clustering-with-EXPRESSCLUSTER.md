@@ -271,7 +271,6 @@ If you want to create an Active-Active cluster, you need one more failover group
     * Start Path: ControlMailboxDatabase01.bat **DB02** Mount
     * Stop Path:  ControlMailboxDatabase01.bat **DB02** Dismount
 
-
 ### How to Debug the Scripts
 The standard output of the scripts will be saved EXPRESSCLUSTER log file (ex. C:\Program Files\EXPRESSCLUSTER\log\scrpl*.log).
 
