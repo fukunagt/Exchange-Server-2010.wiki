@@ -2,6 +2,12 @@
 http://exchangeserverpro.com
 
 ## TechNet
+### Checklist: Perform a New Installation of Exchange 2010
+https://technet.microsoft.com/en-us/library/ff805042%28v=exchg.141%29.aspx?f=255&MSPPError=-2147217396
+
+### Delpoying Exchange 2010
+https://technet.microsoft.com/en-us/library/dd351084(v=exchg.141).aspx
+
 ### The Exchange Team Blog
 http://blogs.technet.com/b/exchange/
 
