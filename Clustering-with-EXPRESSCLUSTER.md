@@ -236,6 +236,15 @@ PS > Dismount-Database -Identity DB01
 |4    |Mirror disk resource          |md-DB01                 |
 |5    |3rd application resource      |appli-control-DB-DB01   |
 
+If you don't use fip nor vcom, ***Entire Dependency* will be as below.
+
+|Depth|Resource                      |Name                    |
+|:----|:-----------------------------|:-----------------------|
+|0    |1st application resource      |appli-check-service-DB01|
+|1    |2nd application resource      |appli-control-AD-DB01   |
+|2    |Mirror disk resource          |md-DB01                 |
+|3    |3rd application resource      |appli-control-DB-DB01   |
+
 ## Mail Send/Receive Test
 Please use Outlook or OWA (Outlook Web App) for mail send/receive test. And please check you can send/receive emails after failover/failback.
 
