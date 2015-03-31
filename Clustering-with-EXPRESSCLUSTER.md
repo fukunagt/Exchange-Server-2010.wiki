@@ -236,7 +236,7 @@ PS > Dismount-Database -Identity DB01
 |4    |Mirror disk resource          |md-DB01                 |
 |5    |3rd application resource      |appli-control-DB-DB01   |
 
-If you don't use fip nor vcom, ***Entire Dependency* will be as below.
+If you don't use fip nor vcom, **Entire Dependency** should be as below.
 
 |Depth|Resource                      |Name                    |
 |:----|:-----------------------------|:-----------------------|
@@ -279,6 +279,15 @@ If you want to create an Active-Active cluster, you need one more failover group
  * **Start Path** and **Stop Path** should be as below;
     * Start Path: ControlMailboxDatabase01.bat **DB02** Mount
     * Stop Path:  ControlMailboxDatabase01.bat **DB02** Dismount
+
+If you don't use fip nor vcom, **Entire Dependency** should be as below.
+
+|Depth|Resource                      |Name                    |
+|:----|:-----------------------------|:-----------------------|
+|0    |1st application resource      |appli-check-service-DB02|
+|1    |2nd application resource      |appli-control-AD-DB02   |
+|2    |Mirror disk resource          |md-DB02                 |
+|3    |3rd application resource      |appli-control-DB-DB02   |
 
 ### How to Debug the Scripts
 The standard output of the scripts will be saved EXPRESSCLUSTER log file (ex. C:\Program Files\EXPRESSCLUSTER\log\scrpl*.log).
