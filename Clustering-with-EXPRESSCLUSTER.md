@@ -179,7 +179,7 @@ PS > Dismount-Database -Identity DB01
    1. Select **application resource** for **Type** and set a resource name for **Name**. Then, click **Next**.
    1. Uncheck the box of **Follow the default dependency** and click **Next**.
    1. Check **Retry Count** or **Failover Threshold** and click **Next**.
-   1. Check **Non-Resident** and set following parameter for **Start Path**. Then, click **Finish**.
+   1. Check **Non-Resident** and set following parameter for **Start Path**.
       * Start Path: CheckExchangeServices01.bat 
       * Stop Path:  (NULL)
    1. Click **Tuning** and set **3600 or longer** for **Timeout** for **Start**. By default, the application resource waits 1800 (= RetryCount x RetryInterval) seconds for all Exchange services to be running. If any services are not running, the application resource starts them and waits 1800 seconds for them to be running. Services can take up to 3600 seconds to start. It is recommended to set the Timeout value to 3600 or longer (= RetryCount x RetryInterval + some buffer).
@@ -194,7 +194,7 @@ PS > Dismount-Database -Identity DB01
    1. Select **application resource** for **Type** and set a resource name for **Name**. Then, click **Next**.
    1. Uncheck the box of **Follow the default dependency**. Then, select the virtual computer name resource (ex. vcom-DB01) and click **Add**. After that, click **Next**.
    1. Check **Retry Count** or **Failover Threshold** and click **Next**.
-   1. Check **Non-Resident** and set following parameter for **Start Path**. Then, click **Finish**.
+   1. Check **Non-Resident** and set following parameter for **Start Path**.
       * Start Path: ControlActiveDirectory01.bat **Your Mailbox Database ID (ex. DB01)**
       * Stop Path:  (NULL)
    1. Click **Tuning** and set **0** for **Normal Return Value** on the **Parameter** tab.
@@ -205,7 +205,7 @@ PS > Dismount-Database -Identity DB01
 1. Change dependency of the mirror disk resource (ex. md-DB01).
    1. Right click the mirror disk resource and click **Property**.
    1. Click **Dependency** tab.
-   1. Select the 2nd application resource (ex. appli-control-AD-DB01) and click **Add**.
+   1. Uncheck the box of **Follow the default dependency**. Then, select the 2nd application resource (ex. appli-control-AD-DB01) and click **Add**.
    1. Click **OK**.
 1. Add 3rd application resource (ex. appli-control-DB-DB01). 
    1. Right click a failover group and click **Add Resource**.
