@@ -212,7 +212,7 @@ PS > Dismount-Database -Identity DB01
    1. Select **application resource** for **Type** and set a resource name for **Name**. Then, click **Next**.
    1. Uncheck the box of **Follow the default dependency**. Then, select the mirror disk resource (ex. md) and click **Add**. After that, click **Next**.
    1. Check **Retry Count** or **Failover Threshold** and click **Next**.
-   1. Check **Non-Resident** and set following parameter for **Start Path**. Then, click **Finish**.
+   1. Check **Non-Resident** and set following parameter for **Start Path**.
       * Start Path: ControlMailboxDatabase01.bat **Your Mailbox Database ID (ex. DB01)** Mount
       * Stop Path:  ControlMailboxDatabase01.bat **Your Mailbox Database ID (ex. DB01)** Dismount
    1. Click **Tuning** and set **0** for **Normal Return Value** on the **Parameter** tab.
